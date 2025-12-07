@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>DreamHomes Real Estate</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #eef6ff;
+    }
+
+    header {
+        text-align: center;
+        padding: 25px;
+        background: #004e92;
+        color: white;
+    }
+
+    nav {
+        text-align: center;
+        background: #c2ddff;
+        padding: 10px;
+    }
+
+    nav a {
+        color: #003366;
+        text-decoration: none;
+        margin: 0 20px;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        text-decoration: underline;
+    }
+
+    main {
+        padding: 20px;
+        max-width: 1100px;
+        margin: auto;
+    }
+
+    section {
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+        border: 1px solid #aac5ff;
+        margin-bottom: 40px;
+    }
+
+    h2 {
+        color: #003366;
+        margin-top: 0;
+    }
+
+    /* Property Images */
+    .property-img {
+        width: 100%;
+        height: 160px;
+        object-fit: cover;
+        border-radius: 6px;
+        margin-bottom: 10px;
+        border: 1px solid #aac5ff;
+    }
+
+    .property {
+        border-bottom: 1px solid #aac5ff;
+        padding: 15px 0;
+    }
+
+    .property:last-child {
+        border-bottom: none;
+    }
+
+    .price {
+        font-weight: bold;
+        color: #004e92;
+        float: right;
+    }
+
+    /* Search Filters */
+    #search-box, select {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 12px;
+        border: 1px solid #a6c0ff;
+        border-radius: 4px;
+    }
+
+    /* Inquiry Form */
+    form label {
+        display: block;
+        margin-top: 10px;
+        font-weight: bold;
+    }
+
+    form input, form textarea, form select {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        border-radius: 4px;
+        border: 1px solid #a6c0ff;
+        box-sizing: border-box;
+    }
+
+    form button {
+        margin-top: 15px;
+        padding: 10px 20px;
+        background: #004e92;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    form button:hover {
+        background: #003366;
+    }
+
+    footer {
+        text-align: center;
+        padding: 15px;
+        background: #004e92;
+        color: white;
+        margin-top: 20px;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>DreamHomes Real Estate</h1>
+    <p>Find Your Perfect Property 🏡🔑</p>
+</header>
+
+<!-- NAVIGATION -->
+<nav>
+    <a href="#listings">Property Listings</a>
+    <a href="#search">Search</a>
+    <a href="#inquiry">Inquiry Form</a>
+</nav>
+
+<main>
+
+<!-- SEARCH FILTER SECTION -->
+<section id="search">
+    <h2>🔍 Search Properties</h2>
+
+    <input type="text" id="search-box" placeholder="Search (Just a demo box)">
+    
+    <select>
+        <option>-- Select Property Type --</option>
+        <option>Apartment</option>
+        <option>Villa</option>
+        <option>Bungalow</option>
+        <option>Commercial Shop</option>
+    </select>
+
+    <select>
+        <option>-- Select Budget Range --</option>
+        <option>Below ₹40 Lakh</option>
+        <option>₹40 Lakh - ₹1 Crore</option>
+        <option>₹1 Crore - ₹2 Crore</option>
+        <option>Above ₹2 Crore</option>
+    </select>
+
+</section>
+
+<!-- PROPERTY LISTINGS SECTION -->
+<section id="listings">
+    <h2>🏠 Property Listings</h2>
+
+    <!-- 3BHK Apartment -->
+    <div class="property">
+        <img src="https://images.pexels.com/photos/259962/pexels-photo-259962.jpeg?auto=compress&cs=tinysrgb&w=1000"
+             class="property-img" alt="3BHK Apartment">
+        <strong>3BHK Luxury Apartment</strong> 
+        <span class="price">₹85 Lakh</span>
+        <p>Located at City Center, near metro station.</p>
+    </div>
+
+    <!-- Duplex Villa -->
+    <div class="property">
+        <img src="https://images.pexels.com/photos/1643383/pexels-photo-1643383.jpeg?auto=compress&cs=tinysrgb&w=1000"
+             class="property-img" alt="Duplex Villa">
+        <strong>Modern Duplex Villa</strong> 
+        <span class="price">₹1.75 Crore</span>
+        <p>Spacious villa with private garden and parking.</p>
+    </div>
+
+    <!-- Commercial Shop -->
+    <div class="property">
+        <img src="https://images.pexels.com/photos/4464619/pexels-photo-4464619.jpeg?auto=compress&cs=tinysrgb&w=1000"
+             class="property-img" alt="Commercial Shop">
+        <strong>Commercial Shop</strong> 
+        <span class="price">₹55 Lakh</span>
+        <p>Located in prime market area, best for business.</p>
+    </div>
+
+    <!-- Independent House -->
+    <div class="property">
+        <img src="https://images.pexels.com/photos/259600/pexels-photo-259600.jpeg?auto=compress&cs=tinysrgb&w=1000"
+             class="property-img" alt="Independent House">
+        <strong>Independent 4BHK House</strong> 
+        <span class="price">₹2.20 Crore</span>
+        <p>Spacious house with garden & terrace.</p>
+    </div>
+
+</section>
+
+<!-- INQUIRY FORM SECTION -->
+<section id="inquiry">
+    <h2>📩 Inquiry Form</h2>
+    <p>Interested in a property? Send your inquiry below:</p>
+
+    <form>
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter email" required>
+
+        <label>Phone Number</label>
+        <input type="tel" placeholder="Enter phone number" required>
+
+        <label>Property Interested In</label>
+        <input type="text" placeholder="Write the property name" required>
+
+        <label>Message</label>
+        <textarea rows="3" placeholder="Enter your message..." required></textarea>
+
+        <button type="submit">Submit Inquiry</button>
+    </form>
+
+    <p><small>*This form is only for demo purpose — no real inquiry will be sent.</small></p>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    © 2025 DreamHomes Real Estate | Student Project | Built with ❤️
+</footer>
+
+</body>
+</html>
